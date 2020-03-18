@@ -37,4 +37,8 @@ Ekosistem sistem operasi yang ada pada perangkat saya adalah Windows 10 Home 64-
 
 versi Node.js yang terinstall di komputer saya adalah v12.16.1
 
+``Nama        : Wiku Purwo Adi``
 
+``NIM         : 1800016059``
+
+``Kelas prak. : Tekweb Lanjut (D)``
