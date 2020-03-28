@@ -1,7 +1,8 @@
 Langkah-Langkah Installasi Angular
 1. Install Angular cli melalui terminal untuk Ubuntu OS dan cmd untuk Windows OS dengan menjalankan perintah `npm install -g @angular/cli` kemudian tunggu hingga proses selesai
   
-2. Cek versi angular cli yg terinstall dengan menjalankan perintah `ng version` 
+2. Cek versi angular cli yg terinstall dengan menjalankan perintah `ng versio
+(https://user-images.githubusercontent.com/62318660/77820215-278b9d80-7113-11ea-9c55-a49adb63a95a.PNG) 
 
 3. Selanjutnya membuat aplikasi project baru. Sebelum membuat aplikasi project baru, siapkan terlebih dahulu folder LOCAL_PROJECT sebagai wadah untuk membuat aplikasi project baru ini. Setelah membuat folder diatas langkah selanjutnya adalah masuk ke folder tsb melalui cmd dan menjalankan perintah `ng new (nama aplikasi)` untuk membuat aplikasi. Kemudian akan muncul pertanyann “would yoi like to add angular routing?” Ketik y karena nantinya kita akan menavigasi aplikasi tersebut. Untuk stylesheet format nya pilih SCSS karena pada dasarnya SCSS sama dengan CSS namun kali ini kita akan memilih SCSS. Kemudian tunggu hingga proses selesai.
 
