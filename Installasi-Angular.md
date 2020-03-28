@@ -1,5 +1,5 @@
 Langkah-Langkah Installasi Angular
-1. Install Angular cli melalui terminal untuk Ubuntu OS dan cmd untuk Windows OS dengan menjalankan perintah `npm install -g @angular/cli` kemudian tunggu hingga proses selesai.
+1. Install Angular cli melalui terminal untuk Ubuntu OS dan cmd untuk Windows OS dengan menjalankan perintah `npm install -g @angular/cli` kemudian tunggu hingga proses selesai
   
 2. Cek versi angular cli yg terinstall dengan menjalankan perintah `ng version` 
 
