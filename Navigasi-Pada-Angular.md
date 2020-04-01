@@ -1,7 +1,7 @@
 Langkah – langkah Membuat Navigasi Pada Angular
 1. Megedit halaman_utama.html buat list baru yaitu HOME, STUDENT dan TEACHER
 2. Membuat halaman HOME melalui Git Bush dari folder project, kemudian menjalankan perintah ng g component pages/home. /home disini adalah nama directory untuk menyimpan file-file seperti (.html),(.scss),(.ts) dan (.spec.ts) dari halaman HOME, file-file ini nantinya akan terbuat secara otomatis. 
- 
+
 
 3. Merouting list HOME yang telah dibuat agar dapat menampilkan isi dari home.component.html , home.component.html ini adalah sebagai file index/halaman utama dari halaman HOME kurang lebih seperti itu. Cara routingnya adalah dengan membuat objek di app-routing-module.ts yang memuat tentang home.component.html. Seperti pada gambar berikut ini.
  
