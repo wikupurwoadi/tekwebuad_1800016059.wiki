@@ -16,7 +16,7 @@
 3. Mensingkronisasi Git Bash dengan akun Git Hub kita dengan cara jalankan perintah `git config  –global user.name “”username github”` dan perintah `git config –global user.email “alamat email Github”`. Selanjutnya lakukan inisialisasi dengan perintah `git init`.
 4. Menambahkan project dengan cara menjalankan perintah `git add .` .
 5. Menjalankan perintah `git commit -m` sebagai penanda update.
-6. Meremote dengan perintah `git remote add origin (url repository)` kemudian Mengupload project dengan cara menjalankan perintah git push origin master. Jika masih terdapat error jalankan perintah `git push origin master –force`.
+6. Meremote dengan perintah `git remote add origin (url repository)` kemudian Mengupload project dengan cara menjalankan perintah `git push origin master`. Jika masih terdapat error jalankan perintah `git push origin master –force`.
 
  
 
